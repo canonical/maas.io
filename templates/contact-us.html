@@ -69,6 +69,16 @@
               <label for="canonicalUpdatesOptIn">I agree to receive information about Canonical&rsquo;s products and services.</label>
             </li>
             <li class="u-sv3">In submitting this form, I confirm that I have read and agree to <a href="https://www.ubuntu.com/legal/dataprivacy/contact" target="_blank">Canonical&rsquo;s Privacy Notice</a> and <a aria-label="Read the Canonical privacy policy" target="_blank" href="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy">Privacy Policy</a>.</li>
+            {# These are honey pot fields to catch bots #}
+            <li class="u-off-screen" aria-hidden="true">
+              <label class="website" for="contact-website">Website:</label>
+              <input name="website" type="text" class="website" autocomplete="off" value="" id="contact-website" tabindex="-1" />
+            </li>
+            <li class="u-off-screen" aria-hidden="true">
+              <label class="name" for="contact-name">Name:</label>
+              <input name="name" type="text" class="name" autocomplete="off" value="" id="contact-name" tabindex="-1" />
+            </li>
+            {# End of honey pots #}
             <li>
               <button type="submit" class="p-button--positive" onclick="dataLayer.push({'event' : 'GAEvent', 'eventCategory' : 'Internal link', 'eventAction' : 'Click', 'eventLabel' : 'Submit contact us' });">Submit</button>
               </span>

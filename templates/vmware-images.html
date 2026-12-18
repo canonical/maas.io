@@ -50,6 +50,26 @@
               <label for="Consent_to_Processing__c"></label>
             </div>
             <p>In submitting this form, I confirm that I have read and agree to <a href="https://www.ubuntu.com/legal/data-privacy">Canonical&rsquo;s Privacy Notice</a> and <a href="https://www.ubuntu.com/legal/data-privacy/esxi">Privacy Policy</a>.
+            {# These are honey pot fields to catch bots #}
+            <div class="u-off-screen">
+                <label class="website" for="website">Website:</label>
+                <input name="website"
+                    type="text"
+                    class="website"
+                    autocomplete="off"
+                    value=""
+                    id="website"
+                    tabindex="-1" />
+                <label class="name" for="name">Name:</label>
+                <input name="name"
+                    type="text"
+                    class="name"
+                    autocomplete="off"
+                    value=""
+                    id="name"
+                    tabindex="-1" />
+            </div>
+            {# End of honey pots #}
             <div class="p-form__group">
               <button type="submit" class="p-button--positive">Download template</button>
             </div>
